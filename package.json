@@ -1,0 +1,22 @@
+{
+  "name": "jy-api-lite",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "docs:check": "node scripts/check-api-docs.mjs",
+    "docs:new": "node scripts/create-api-doc.mjs"
+  },
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.1"
+  }
+}
